@@ -317,6 +317,16 @@ header a { transition: opacity .5s ease; }
 .shot.phone { width: 203px; aspect-ratio: 424 / 853; }
 .shot img { object-fit: contain; }
 @media (max-width: 768px) { .shot.dash { max-width: 321px; } .shot.phone { width: 187px; } }
+
+/* Synthetic Users card (open case: links to its page instead of the password modal) */
+.case.synth { --amp: 32px; }
+.shot.login { width: 100%; max-width: 409px; height: auto; aspect-ratio: 2048 / 1097; border-radius: 8px; }
+@media (max-width: 768px) {
+  .case.synth { --amp: 14px; }
+  .case.synth .case-img { height: 388px; }
+  .case.synth .case-info { gap: 40px; }
+  .shot.login { max-width: 308px; }
+}
 </style>
 </head>
 <body>
@@ -374,6 +384,21 @@ header a { transition: opacity .5s ease; }
         </div>
       </div>
     </div>
+      <a class="case synth" href="synthetic-users.html" data-speed="0.08" aria-label="Synthetic Users case">
+      <div class="case-img"><div class="shot login"><img src="synthetic-users-login.webp" alt="Veer login screen" width="2048" height="1097" loading="lazy" decoding="async"></div></div>
+      <div class="case-info">
+        <div class="case-head">
+          <h3>Synthetic<br>Users</h3>
+          <div class="case-tools"><svg class="arrow" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"/></svg></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><p class="v">Personal project</p><p class="l">concept, UX and prototype</p></div>
+          <div class="stat"><p class="v">Figma + Claude</p><p class="l">design and prototype tools</p></div>
+          <div class="stat"><p class="v">5</p><p class="l">evaluation methods</p></div>
+          <div class="stat"><p class="v">4</p><p class="l">product principles</p></div>
+        </div>
+      </div>
+    </a>
   </section>
 
   <section class="about reveal" id="about">
