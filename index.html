@@ -332,9 +332,18 @@ header a { transition: opacity .5s ease; }
 <style>
 :root{--bg:#fafafb}
 header{gap:16px}header nav{margin-left:auto}
-.language-switch{display:inline-flex;align-items:center;gap:4px;flex-shrink:0;font-size:13px;line-height:20px;font-weight:400}.language-switch a{padding:4px 7px;border-radius:12px;color:#666}.language-switch a[aria-current]{color:#1d1d1f;font-weight:700;background:var(--surface)}.language-switch a:focus-visible{outline:2px solid currentColor}
+
 @media(max-width:768px){header{flex-wrap:wrap;gap:12px}header nav{margin-left:0;gap:20px}}
-</style><link href="https://donaduzzi.com/" hreflang="en" rel="alternate"/><link href="https://donaduzzi.com/index-pt.html" hreflang="pt-BR" rel="alternate"/><style>header .language-switch a{text-decoration:none}</style></head>
+</style><link href="https://donaduzzi.com/" hreflang="en" rel="alternate"/><link href="https://donaduzzi.com/index-pt.html" hreflang="pt-BR" rel="alternate"/><style></style><style id="shared-controls">/* Shared language selector */
+.language-switch{display:inline-flex;align-items:center;gap:4px;flex-shrink:0;font-size:13px;line-height:20px;font-weight:400;padding:0;border:0;border-radius:0;background:transparent}
+.language-switch a{display:inline-flex;align-items:center;justify-content:center;min-width:30px;padding:4px 7px;border-radius:12px;color:#666;text-decoration:none;font-weight:400;line-height:20px;box-sizing:border-box}
+.language-switch a[aria-current="page"]{color:#1d1d1f;font-weight:700;background:#f2f2f7}
+.language-switch a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+
+.top{display:grid;place-items:center;padding:0;line-height:1}.top svg{display:block;flex:none;margin:0}
+
+.case-tools .arrow{display:block;align-self:center;flex:none}
+</style></head>
 <body>
 <div class="page">
 <header>
@@ -362,7 +371,7 @@ header{gap:16px}header nav{margin-left:auto}
 <div class="case-info">
 <div class="case-head">
 <h3>Financial Dashboard</h3>
-<div class="case-tools"><svg aria-hidden="true" class="arrow" height="24" viewbox="0 0 24 24" width="24"><path d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"></path></svg></div>
+<div class="case-tools"><svg aria-hidden="true" class="arrow" height="24" viewbox="0 0 24 24" width="24"><path transform="translate(.5 -.5)" d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"></path></svg></div>
 </div>
 <div class="stats">
 <div class="stat"><p class="v">Bradesco</p><p class="l">bank</p></div>
@@ -377,7 +386,7 @@ header{gap:16px}header nav{margin-left:auto}
 <div class="case-info">
 <div class="case-head">
 <h3>Crypto App</h3>
-<div class="case-tools"><span class="pill">App in test</span><svg aria-hidden="true" class="arrow" height="24" viewbox="0 0 24 24" width="24"><path d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"></path></svg></div>
+<div class="case-tools"><span class="pill">App in test</span><svg aria-hidden="true" class="arrow" height="24" viewbox="0 0 24 24" width="24"><path transform="translate(.5 -.5)" d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"></path></svg></div>
 </div>
 <div class="stats">
 <div class="stat"><p class="v">Bradesco</p><p class="l">bank</p></div>
@@ -392,7 +401,7 @@ header{gap:16px}header nav{margin-left:auto}
 <div class="case-info">
 <div class="case-head">
 <h3>Synthetic Users</h3>
-<div class="case-tools"><svg aria-hidden="true" class="arrow" height="24" viewbox="0 0 24 24" width="24"><path d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"></path></svg></div>
+<div class="case-tools"><svg aria-hidden="true" class="arrow" height="24" viewbox="0 0 24 24" width="24"><path transform="translate(.5 -.5)" d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"></path></svg></div>
 </div>
 <div class="stats">
 <div class="stat"><p class="v">Personal project</p><p class="l">concept, UX and prototype</p></div>
@@ -450,9 +459,7 @@ header{gap:16px}header nav{margin-left:auto}
 </div>
 </div>
 </div>
-<a aria-label="Back to top" class="top" href="#top">
-<svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16" width="16"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"></path></svg>
-</a>
+<a aria-label="Back to top" class="top" href="#top"><svg aria-hidden="true" focusable="false" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 16 16" width="16"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></a>
 <script>
 (function () {
   function toTop(e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
